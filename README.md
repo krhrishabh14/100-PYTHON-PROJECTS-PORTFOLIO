@@ -7,6 +7,8 @@ A curated collection of **100 Python projects** organized into four tiers—from
 
 ---
 
+> **Note:** these are short practice scripts. Many, especially in the hardware and advanced tiers, are starter outlines that show the idea rather than full implementations.
+
 ## Repository Structure
 
 | Folder | Tier | Focus |
@@ -136,10 +138,9 @@ A curated collection of **100 Python projects** organized into four tiers—from
 ```bash
 git clone https://github.com/krhrishabh14/100-PYTHON-PROJECTS-PORTFOLIO.git
 cd 100-PYTHON-PROJECTS-PORTFOLIO
-
+python ADVANCED/85_blockchain_prototype.py
 ```
 
 ## Author
 
 * **[Hrishabh Kumar](https://github.com/krhrishabh14)** — [Activity](https://github.com/krhrishabh14/100-PYTHON-PROJECTS-PORTFOLIO/activity) · [MIT License](https://github.com/krhrishabh14/100-PYTHON-PROJECTS-PORTFOLIO/blob/main/LICENSE)
-
