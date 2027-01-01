@@ -134,7 +134,7 @@ A curated collection of **100 Python projects** organized into four tiers—from
 ## Quick Start
 
 ```bash
-git clone [https://github.com/krhrishabh14/100-PYTHON-PROJECTS-PORTFOLIO.git](https://github.com/krhrishabh14/100-PYTHON-PROJECTS-PORTFOLIO.git)
+git clone https://github.com/krhrishabh14/100-PYTHON-PROJECTS-PORTFOLIO.git
 cd 100-PYTHON-PROJECTS-PORTFOLIO
 
 ```
