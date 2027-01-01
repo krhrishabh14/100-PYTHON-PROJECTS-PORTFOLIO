@@ -36,4 +36,5 @@ jobs:
         flake8 . --count --exit-zero --max-complexity=10 --max-line-length=127 --statistics
     - name: Test with pytest
       run: |
-        pytest
+        # exit code 5 means no tests were found, which is fine until some are added
+        pytest || [ $? -eq 5 ]

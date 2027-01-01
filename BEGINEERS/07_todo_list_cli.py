@@ -8,8 +8,7 @@ FILENAME = "tasks.txt"
 
 def add_task(task):
     with open(FILENAME, "a") as f:
-        f.write(task + "
-")
+        f.write(task + "\n")
 
 def view_tasks():
     if not os.path.exists(FILENAME):
@@ -17,8 +16,7 @@ def view_tasks():
         return
     with open(FILENAME, "r") as f:
         tasks = f.readlines()
-    print("
-Tasks:")
+    print("\nTasks:")
     for idx, t in enumerate(tasks, 1):
         print(f"{idx}. {t.strip()}")
 

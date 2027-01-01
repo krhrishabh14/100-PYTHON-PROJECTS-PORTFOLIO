@@ -17,5 +17,4 @@ def fetch_random_wiki_summary():
 
 if __name__ == "__main__":
     title, extract = fetch_random_wiki_summary()
-    print(f"Title: {title}
-Summary: {extract}")
+    print(f"Title: {title}\nSummary: {extract}")

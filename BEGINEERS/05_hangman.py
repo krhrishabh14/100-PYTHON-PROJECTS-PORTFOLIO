@@ -10,8 +10,7 @@ def hangman():
     print("--- Hangman Game ---")
     while tries > 0:
         display = "".join([letter if letter in guessed else "_" for letter in word])
-        print(f"
-Word: {display} | Remaining Tries: {tries}")
+        print(f"\nWord: {display} | Remaining Tries: {tries}")
         if "_" not in display:
             print("You won!")
             return

@@ -11,6 +11,5 @@ def md_to_html(md_text):
     return html
 
 if __name__ == "__main__":
-    md = "# Hello World
-**Bold text**"
+    md = "# Hello World\n**Bold text**"
     print(md_to_html(md))

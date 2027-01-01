@@ -10,8 +10,7 @@ def set_alarm(target_time_str):
     while True:
         now = datetime.datetime.now().strftime("%H:%M")
         if now == target_time_str:
-            print("
-[ALARM] Wake up! Time reached!")
+            print("\n[ALARM] Wake up! Time reached!")
             break
         time.sleep(1)
 

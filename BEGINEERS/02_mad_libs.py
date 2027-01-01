@@ -10,8 +10,7 @@ def mad_libs():
     adverb = input("Enter an adverb: ")
 
     story = f"The {adjective} {noun} decided to {verb} {adverb} across the road."
-    print("
-Here is your story:")
+    print("\nHere is your story:")
     print(story)
 
 if __name__ == "__main__":
